@@ -5,7 +5,7 @@ This repository contains eight TypeScript problems and two short blogs covering 
 There are eight beginner friendly problems that cover optional parameters, union types, type narrowing, readonly tuples, generics, interfaces, classes with access modifiers, and async functions. Each one applies these concepts to a small, practical task, such as filtering courses, combining arrays, or validating a user's age.
 
 ## Blogs
-### 1. TypeScript Access Modifiers
+### 1. [TypeScript Access Modifiers](./how-access-modifiers-work-in-typescript.md)
 Explains how `public`, `private`, and `protected` control access to class members, and how `readonly` prevents properties from being reassigned. Each one includes a code example.
 
 ### 2. Understanding `any`, `unknown`, and `never` Hierarchy
