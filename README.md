@@ -8,5 +8,5 @@ There are eight beginner friendly problems that cover optional parameters, union
 ### 1. [TypeScript Access Modifiers](./how-access-modifiers-work-in-typescript.md)
 Explains how `public`, `private`, and `protected` control access to class members, and how `readonly` prevents properties from being reassigned. Each one includes a code example.
 
-### 2. Understanding `any`, `unknown`, and `never` Hierarchy
+### 2. [Understanding `any`, `unknown`, and `never` Hierarchy](./understanding-type-hierarchy.md)
 Explains where these types fit in TypeScript's type hierarchy and how they behave. It also explains why `unknown` is a safer choice than `any` when a value's type isn't known.
